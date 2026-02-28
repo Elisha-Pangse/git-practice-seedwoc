@@ -1,1 +1,1 @@
-getElementBy ID 
+console.log ("welcome to my project")
